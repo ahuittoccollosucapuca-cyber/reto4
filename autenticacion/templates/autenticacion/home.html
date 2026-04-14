@@ -1,0 +1,12 @@
+{% extends 'autenticacion/base.html' %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="card shadow-sm p-4">
+        <h1>¡Bienvenido, {{ user.username }}!</h1>
+        <p class="lead">Has entrado al sistema de elecciones.</p>
+        <hr>
+        <p>Utiliza el menú de navegación superior para comenzar a votar o gestionar tu cuenta.</p>
+    </div>
+</div>
+{% endblock %}
